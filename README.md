@@ -356,11 +356,7 @@ The application is designed for cloud deployment with separate frontend, backend
 | Database | Neon PostgreSQL |
 | AI service | Cloud-hosted Python FastAPI service |
 
-**Live Application:** [Add deployed application URL]
 
-**Backend API:** [Add backend API URL]
-
-**API Documentation:** [Add API documentation URL, if publicly available]
 
 ---
 
